@@ -1,1 +1,1 @@
-{"locked":[],"adminCode":"AF-ADMIN-2026","keys":[{"key":"AF-1-20261223-67406C-9779","days":1,"expiry":"2026-12-23T09:53:29.822Z","locked":false},{"key":"AF-1-20261223-4BA82F-12DC","days":1,"expiry":"2026-12-23T09:53:32.446Z","locked":false}]}
+{"locked":["AF-1-20261223-4BA82F-12DC"],"adminCode":"AF-ADMIN-2026","keys":[{"key":"AF-1-20261223-67406C-9779","days":1,"expiry":"2026-12-23T09:53:29.822Z","locked":false}]}
